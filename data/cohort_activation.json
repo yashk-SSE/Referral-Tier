@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-22T02:54:04Z",
+    "generated_at": "2026-11-23T15:47:31Z",
     "as_of_date": "2026-10-31",
     "cohorts": [
       "Q3 FY20-21",
@@ -66520,7 +66520,7 @@
       "city": "Nagpur",
       "month": "2026-05",
       "tier": "Bronze",
-      "pop": 276,
+      "pop": 277,
       "act": 17,
       "repeat_act": 2,
       "prior_tier": "Bronze"
@@ -67530,7 +67530,7 @@
       "city": "Nagpur",
       "month": "2026-05",
       "tier": "Stones",
-      "pop": 182,
+      "pop": 181,
       "act": 10,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -68000,7 +68000,7 @@
       "city": "Nagpur",
       "month": "2026-06",
       "tier": "Bronze",
-      "pop": 282,
+      "pop": 283,
       "act": 21,
       "repeat_act": 5,
       "prior_tier": "Bronze"
@@ -68960,7 +68960,7 @@
       "city": "Nagpur",
       "month": "2026-06",
       "tier": "Stones",
-      "pop": 187,
+      "pop": 186,
       "act": 10,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -69370,7 +69370,7 @@
       "city": "Nagpur",
       "month": "2026-07",
       "tier": "Bronze",
-      "pop": 287,
+      "pop": 288,
       "act": 12,
       "repeat_act": 3,
       "prior_tier": "Bronze"
@@ -70330,7 +70330,7 @@
       "city": "Nagpur",
       "month": "2026-07",
       "tier": "Stones",
-      "pop": 196,
+      "pop": 195,
       "act": 5,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -70780,7 +70780,7 @@
       "city": "Nagpur",
       "month": "2026-08",
       "tier": "Bronze",
-      "pop": 302,
+      "pop": 303,
       "act": 17,
       "repeat_act": 3,
       "prior_tier": "Bronze"
@@ -71690,7 +71690,7 @@
       "city": "Nagpur",
       "month": "2026-08",
       "tier": "Stones",
-      "pop": 204,
+      "pop": 203,
       "act": 7,
       "repeat_act": 1,
       "prior_tier": "Stones"
@@ -72090,7 +72090,7 @@
       "city": "Nagpur",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 307,
+      "pop": 308,
       "act": 17,
       "repeat_act": 3,
       "prior_tier": "Bronze"
@@ -73010,7 +73010,7 @@
       "city": "Nagpur",
       "month": "2026-09",
       "tier": "Stones",
-      "pop": 204,
+      "pop": 203,
       "act": 3,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -73370,7 +73370,7 @@
       "city": "Nagpur",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 313,
+      "pop": 314,
       "act": 19,
       "repeat_act": 2,
       "prior_tier": "Bronze"
@@ -74340,7 +74340,7 @@
       "city": "Nagpur",
       "month": "2026-10",
       "tier": "Stones",
-      "pop": 208,
+      "pop": 207,
       "act": 11,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -102570,8 +102570,8 @@
       "city": "Bhopal",
       "month": "2026-08",
       "tier": "Bronze",
-      "pop": 18,
-      "act": 1,
+      "pop": 19,
+      "act": 2,
       "repeat_act": 0,
       "prior_tier": "Bronze"
     },
@@ -103640,8 +103640,8 @@
       "city": "Bhopal",
       "month": "2026-08",
       "tier": "Stones",
-      "pop": 58,
-      "act": 3,
+      "pop": 57,
+      "act": 2,
       "repeat_act": 1,
       "prior_tier": "Stones"
     },
@@ -104190,7 +104190,7 @@
       "city": "Bhopal",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 39,
+      "pop": 40,
       "act": 4,
       "repeat_act": 1,
       "prior_tier": "Bronze"
@@ -105360,7 +105360,7 @@
       "city": "Bhopal",
       "month": "2026-09",
       "tier": "Stones",
-      "pop": 114,
+      "pop": 113,
       "act": 14,
       "repeat_act": 3,
       "prior_tier": "Stones"
@@ -105940,7 +105940,7 @@
       "city": "Bhopal",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 59,
+      "pop": 60,
       "act": 9,
       "repeat_act": 2,
       "prior_tier": "Bronze"
@@ -107330,7 +107330,7 @@
       "city": "Bhopal",
       "month": "2026-10",
       "tier": "Stones",
-      "pop": 192,
+      "pop": 191,
       "act": 18,
       "repeat_act": 8,
       "prior_tier": "Stones"
