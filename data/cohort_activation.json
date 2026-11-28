@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-23T15:47:31Z",
+    "generated_at": "2026-11-28T04:34:03Z",
     "as_of_date": "2026-10-31",
     "cohorts": [
       "Q3 FY20-21",
@@ -92140,7 +92140,7 @@
       "city": "Nagpur",
       "month": "2026-05",
       "tier": "Bronze",
-      "pop": 84,
+      "pop": 85,
       "act": 6,
       "repeat_act": 1,
       "prior_tier": "Bronze"
@@ -92580,7 +92580,7 @@
       "city": "Nagpur",
       "month": "2026-05",
       "tier": "Sticks",
-      "pop": 521,
+      "pop": 520,
       "act": 23,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -93630,7 +93630,7 @@
       "city": "Nagpur",
       "month": "2026-06",
       "tier": "Bronze",
-      "pop": 167,
+      "pop": 168,
       "act": 22,
       "repeat_act": 6,
       "prior_tier": "Bronze"
@@ -94240,7 +94240,7 @@
       "city": "Nagpur",
       "month": "2026-06",
       "tier": "Sticks",
-      "pop": 916,
+      "pop": 915,
       "act": 48,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -95420,7 +95420,7 @@
       "city": "Nagpur",
       "month": "2026-07",
       "tier": "Bronze",
-      "pop": 265,
+      "pop": 266,
       "act": 9,
       "repeat_act": 4,
       "prior_tier": "Bronze"
@@ -96180,7 +96180,7 @@
       "city": "Nagpur",
       "month": "2026-07",
       "tier": "Sticks",
-      "pop": 1527,
+      "pop": 1526,
       "act": 43,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -97370,7 +97370,7 @@
       "city": "Nagpur",
       "month": "2026-08",
       "tier": "Bronze",
-      "pop": 328,
+      "pop": 329,
       "act": 19,
       "repeat_act": 2,
       "prior_tier": "Bronze"
@@ -98120,7 +98120,7 @@
       "city": "Nagpur",
       "month": "2026-08",
       "tier": "Sticks",
-      "pop": 1484,
+      "pop": 1483,
       "act": 34,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -99220,7 +99220,7 @@
       "city": "Nagpur",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 356,
+      "pop": 357,
       "act": 24,
       "repeat_act": 6,
       "prior_tier": "Bronze"
@@ -99970,7 +99970,7 @@
       "city": "Nagpur",
       "month": "2026-09",
       "tier": "Sticks",
-      "pop": 1450,
+      "pop": 1449,
       "act": 44,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -101060,7 +101060,7 @@
       "city": "Nagpur",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 376,
+      "pop": 377,
       "act": 29,
       "repeat_act": 8,
       "prior_tier": "Bronze"
@@ -101850,7 +101850,7 @@
       "city": "Nagpur",
       "month": "2026-10",
       "tier": "Sticks",
-      "pop": 1406,
+      "pop": 1405,
       "act": 42,
       "repeat_act": 0,
       "prior_tier": "Sticks"
