@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T04:34:03Z",
+    "generated_at": "2026-11-29T03:38:53Z",
     "as_of_date": "2026-10-31",
     "cohorts": [
       "Q3 FY20-21",
@@ -12590,7 +12590,7 @@
       "city": "Bengaluru",
       "month": "2026-05",
       "tier": "Bronze",
-      "pop": 6,
+      "pop": 7,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -13080,7 +13080,7 @@
       "city": "Bengaluru",
       "month": "2026-05",
       "tier": "Stones",
-      "pop": 26,
+      "pop": 25,
       "act": 1,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -13260,7 +13260,7 @@
       "city": "Bengaluru",
       "month": "2026-06",
       "tier": "Bronze",
-      "pop": 8,
+      "pop": 9,
       "act": 1,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -13730,7 +13730,7 @@
       "city": "Bengaluru",
       "month": "2026-06",
       "tier": "Stones",
-      "pop": 27,
+      "pop": 26,
       "act": 1,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -13900,7 +13900,7 @@
       "city": "Bengaluru",
       "month": "2026-07",
       "tier": "Bronze",
-      "pop": 8,
+      "pop": 9,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -14340,7 +14340,7 @@
       "city": "Bengaluru",
       "month": "2026-07",
       "tier": "Stones",
-      "pop": 28,
+      "pop": 27,
       "act": 1,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -14510,7 +14510,7 @@
       "city": "Bengaluru",
       "month": "2026-08",
       "tier": "Bronze",
-      "pop": 8,
+      "pop": 9,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -14970,7 +14970,7 @@
       "city": "Bengaluru",
       "month": "2026-08",
       "tier": "Stones",
-      "pop": 28,
+      "pop": 27,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -15130,7 +15130,7 @@
       "city": "Bengaluru",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 8,
+      "pop": 9,
       "act": 1,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -15570,7 +15570,7 @@
       "city": "Bengaluru",
       "month": "2026-09",
       "tier": "Stones",
-      "pop": 28,
+      "pop": 27,
       "act": 1,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -15730,7 +15730,7 @@
       "city": "Bengaluru",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 8,
+      "pop": 9,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -16170,7 +16170,7 @@
       "city": "Bengaluru",
       "month": "2026-10",
       "tier": "Stones",
-      "pop": 27,
+      "pop": 26,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Stones"

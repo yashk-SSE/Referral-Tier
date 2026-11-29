@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T04:36:05Z",
+    "generated_at": "2026-11-29T03:42:03Z",
     "prev_end": "2026-09-30",
     "curr_end": "2026-10-31",
     "prev_label": "Sep '26",
@@ -542479,11 +542479,11 @@
       "sseid": "SSEKA0263",
       "city": "Bengaluru",
       "leads_prev": 1,
-      "orders_prev": 0,
-      "tier_prev": "Stones",
+      "orders_prev": 1,
+      "tier_prev": "Bronze",
       "leads_curr": 1,
-      "orders_curr": 0,
-      "tier_curr": "Stones"
+      "orders_curr": 1,
+      "tier_curr": "Bronze"
     },
     {
       "sseid": "SSEKA0265",
